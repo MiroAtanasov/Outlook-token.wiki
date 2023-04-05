@@ -1,0 +1,1 @@
+https://www.michaelcrump.net/azure-tips-and-tricks-complete-list/
